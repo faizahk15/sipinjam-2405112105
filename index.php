@@ -26,8 +26,6 @@ while ($r = mysqli_fetch_assoc($q)) {
 }
 ?>
 
-<!-- test komentar -->
-
 <!DOCTYPE html>
 <html>
 <head>
