@@ -25,6 +25,9 @@ while ($r = mysqli_fetch_assoc($q)) {
     $nilai[] = (int)$r['jml'];
 }
 ?>
+
+<!-- test komentar -->
+
 <!DOCTYPE html>
 <html>
 <head>
